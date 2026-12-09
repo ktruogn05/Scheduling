@@ -1,0 +1,5 @@
+- Bỏ OCR tên môn học, mã lớp, phòng học, và cột event_text trong kết quả mới.
+- Giữ nhận diện mã giảng viên, ngày và giờ sự kiện; bổ sung morning_busy / afternoon_busy để kiểm duyệt.
+- Đổi ranh giới sáng/chiều thành 12:10 (730 phút), quy ước khoảng nửa mở.
+- Khi build, đồng bộ mã giảng viên của sự kiện với mã đã duyệt trong image_review.csv.
+- Ảnh chỉ bao phủ một phần có thể được reviewed=1, full_day_coverage=0; không được tự kết luận rảnh.

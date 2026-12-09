@@ -1,0 +1,104 @@
+
+.stApp {background:#fcfdfd;color:#243b43}
+.block-container {padding-top:2.5rem;max-width:1240px;padding-bottom:3rem}
+h1,h2,h3 {color:#173b45;letter-spacing:-.025em}
+h1 {font-size:2rem !important;font-weight:650 !important}
+[data-testid="stMetric"] {padding:12px 16px;border-left:2px solid #c7e3df}
+[data-testid="stMetricValue"] {font-size:1.7rem;font-weight:600}
+div.stButton > button[kind="primary"] {background:#087e82;border-color:#087e82}
+[data-testid="stSidebar"] {background:#f9f9f9}
+[data-testid="stSidebar"] h3 {font-size:1rem;color:#30343b;font-weight:600}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {color:#85888e}
+.st-key-sidebar_history [data-testid="stVerticalBlock"] {gap:2px}
+.st-key-sidebar_history button, .st-key-new_run button {
+    background:transparent !important;border:0 !important;box-shadow:none !important;
+    border-radius:8px;min-height:36px;padding:7px 10px;justify-content:flex-start !important;
+    color:#34373d;font-weight:400;text-align:left !important;transition:background .12s ease;
+}
+.st-key-sidebar_history button:hover, .st-key-new_run button:hover {background:#ededed !important;color:#202328}
+.st-key-sidebar_history button:focus-visible, .st-key-new_run button:focus-visible {
+    outline:2px solid #087e82;outline-offset:-2px;
+}
+.st-key-sidebar_history button > div, .st-key-new_run button > div {
+    flex:1 1 auto;min-width:0;width:100%;justify-content:flex-start !important;
+}
+.st-key-sidebar_history button div, .st-key-new_run button div {
+    justify-content:flex-start !important;text-align:left !important;
+}
+.st-key-sidebar_history button [data-testid="stMarkdownContainer"],
+.st-key-new_run button [data-testid="stMarkdownContainer"] {
+    min-width:0;width:100%;text-align:left !important;
+}
+.st-key-new_run button p {text-align:left !important}
+.st-key-sidebar_history button p {
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;
+    font-size:14px;line-height:22px;text-align:left !important;
+}
+.sidebar-history-label {font-size:12px;font-weight:600;color:#929292;margin:22px 10px 6px}
+.intro {color:#687a80;font-size:1rem;margin-bottom:1.2rem;max-width:740px}
+.section-heading {display:flex;align-items:flex-start;gap:12px;margin:20px 0 12px}
+.section-number {display:flex;align-items:center;justify-content:center;flex:0 0 30px;height:30px;
+    border-radius:50%;background:#e5f2ef;color:#126a65;font-size:13px;font-weight:650}
+.section-heading h3 {font-size:1.1rem;line-height:1.45;margin:0;padding:0}
+.section-heading p {color:#697b82;font-size:14px;margin:4px 0 0;line-height:1.5}
+.run-status {border-left:3px solid #c3cdcf;padding:12px 16px;margin:12px 0 16px;background:#f4f7f8;border-radius:0 8px 8px 0}
+.run-status strong {font-size:16px;line-height:1.5;color:#25434b}
+.run-status p {font-size:14px;line-height:1.6;color:#536a72;margin:4px 0 0}
+.run-status.info {background:#eef5fa;border-color:#5c94b4}
+.run-status.success {background:#edf6f1;border-color:#348568}
+.run-status.warning {background:#fff8e9;border-color:#c09232}
+.run-status.error {background:#fff1f0;border-color:#c45852}
+.st-key-solve [data-testid="stForm"] {border-color:#e1e9e8}
+/* Right activity bar and assistant dock. Select by our own stable container keys. */
+.st-key-chat_activity_rail {
+    position:fixed;top:3rem;right:0;bottom:0;width:52px !important;
+    background:#f2f5f5;border-left:1px solid #dce5e5;z-index:990;
+    padding:12px 5px;align-items:center;
+}
+.st-key-chat_activity_rail button {width:40px;height:44px;padding:8px;border:0;border-radius:8px}
+.st-key-chat_toggle button[kind="primary"] {background:#087e82 !important;color:#fff !important}
+.st-key-chat_activity_rail button p, .st-key-chat_close button p {
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);
+}
+.st-key-chat_activity_rail button [data-testid="stIconMaterial"] {font-size:26px}
+.st-key-chat_panel {
+    position:fixed;top:3rem;right:52px;bottom:0;width:390px !important;
+    max-width:calc(100vw - 52px);z-index:989;background:#fff;
+    border-left:1px solid #dce5e5;box-shadow:-6px 0 24px #173b4509;
+    padding:18px 16px 14px;gap:10px !important;overflow:hidden;
+    height:calc(100dvh - 3rem) !important;
+}
+.st-key-chat_panel > * {flex:0 0 auto !important}
+.st-key-chat_panel > [data-testid="stLayoutWrapper"]:has(> .st-key-chat_transcript) {
+    flex:1 1 0 !important;min-height:0 !important;overflow:hidden;
+}
+.st-key-chat_panel_header {border-bottom:1px solid #e7eded;padding-bottom:10px}
+.st-key-chat_panel_header strong {font-size:16px;color:#173b45}
+.st-key-chat_panel [data-testid="stElementContainer"]:has([data-testid="stCaptionContainer"]) {min-height:22px;height:auto !important}
+.st-key-chat_panel_header [data-testid="stHorizontalBlock"] {flex-wrap:nowrap !important;align-items:flex-start}
+.st-key-chat_panel_header [data-testid="stColumn"] {min-width:0 !important}
+.st-key-chat_close button {width:34px;min-height:34px;padding:4px;border:0;background:transparent}
+.st-key-chat_panel [data-testid="stCaptionContainer"] p {font-size:12px;line-height:1.45;margin-bottom:0}
+.st-key-chat_panel p {font-size:14px;line-height:1.6}
+.st-key-chat_suggestions {gap:7px !important}
+.st-key-chat_suggestions button {text-align:left;justify-content:flex-start;border-color:#e1e9e8;background:#f8fbfa}
+.st-key-chat_transcript {height:100% !important;min-height:0 !important;overflow-y:auto;overscroll-behavior:contain;gap:14px !important}
+.st-key-chat_transcript [data-testid="stChatMessage"] {padding:10px 8px;gap:8px}
+.st-key-chat_panel [data-testid="stChatInput"] {flex-shrink:0;border-radius:14px}
+.st-key-chat_panel button:focus-visible,.st-key-chat_activity_rail button:focus-visible {outline:2px solid #087e82;outline-offset:2px}
+@media(max-width:1199px) {
+    [data-testid="stMain"] {padding-right:52px}
+    .st-key-chat_panel {box-shadow:-8px 0 30px #173b4520}
+}
+@media(max-width:640px) {
+    .st-key-chat_panel {padding:12px 10px;gap:8px !important}
+    .st-key-chat_panel_header [data-testid="stColumn"]:first-child {flex:1 1 0 !important}
+    .st-key-chat_panel_header [data-testid="stColumn"]:last-child {flex:0 0 36px !important}
+}
+@media (max-width:640px) {
+    .block-container {padding:1.25rem 1rem 2rem}
+    h1 {font-size:1.65rem !important}
+    .section-heading {margin-top:16px}
+    [data-testid="stMetric"] {padding:8px 10px}
+    [data-testid="stMetricValue"] {font-size:1.4rem}
+}

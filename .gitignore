@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+/web/test-artifacts/
+/*.md
+/*.xlsx
+/*.pdf
+/*.txt
+/*.zip
+/lecturer_schedule_OCR_v04/input/
+/lecturer_schedule_OCR_v04/output/
+/lecturer_schedule_OCR_v04/screenshots/
+/test_input_tu_anh/screenshots/
+/test_input_tu_anh/manifest.json
